@@ -4,14 +4,14 @@ Use either edge of the built-in trackpad like a brightness wheel. The **top edge
 
 ## Install on a MacBook
 
-**[Download TrackSlider 0.9.1 for Apple Silicon (.dmg)](https://github.com/beramm/TrackSlider/releases/download/v0.9.1/TrackSlider-0.9.1-arm64.dmg)**
+**[Download TrackSlider 0.9.2 for Apple Silicon (.dmg)](https://github.com/beramm/TrackSlider/releases/download/v0.9.2/TrackSlider-0.9.2-arm64.dmg)**
 
 The app targets macOS 14 or later and uses the built-in trackpad, keyboard backlight, and display. Hardware testing so far covers the M5 MacBook Pro. Compatibility with other models and macOS versions depends on private Apple interfaces.
 
-1. Open the downloaded disk image and drag **TrackSlider** to **Applications**.
+1. If you are upgrading, quit TrackSlider from its keyboard menu. Open the downloaded disk image and drag **TrackSlider** to **Applications**.
 2. Open **TrackSlider** from Applications. Look for the keyboard icon in the menu bar.
 
-Version 0.9.1 uses an ad-hoc signature and has no Apple notarization. If macOS blocks the first launch because it cannot verify the developer, review the release and its checksum. If you trust this copy, choose **System Settings → Privacy & Security → Open Anyway** after the first launch attempt. [Release notes and SHA-256 checksum](https://github.com/beramm/TrackSlider/releases/tag/v0.9.1) · [Apple’s first-launch guidance](https://support.apple.com/en-us/102445)
+The app in the disk image is signed with Developer ID and carries its Apple notarization ticket. On first launch, macOS may ask you to confirm that you want to open a downloaded app. Choose **Open**. [Release notes and SHA-256 checksum](https://github.com/beramm/TrackSlider/releases/tag/v0.9.2) · [Apple’s first-launch guidance](https://support.apple.com/en-us/102445)
 
 ## Use the app
 

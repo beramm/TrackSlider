@@ -48,7 +48,7 @@ Next, check the compact readout against the physical housing during a swipe on e
 
 ## Progress log
 
-- **Developer ID distribution (0.9.2).** Xcode signed the app with Developer ID Application, enabled the hardened runtime, applied a secure timestamp and uploaded build 11 to Apple for notarization. Gesture, session, HUD and guide tests passed. Awaiting Apple's ticket before packaging and publishing the new download.
+- **Developer ID distribution (0.9.2).** Xcode signed the app with Developer ID Application, enabled the hardened runtime, applied a secure timestamp and uploaded build 11 to Apple for notarization. Gesture, session, HUD and guide tests passed. Validated the stapled ticket, signature and Gatekeeper assessment on the app copied from the [public 0.9.2 disk image](https://github.com/beramm/TrackSlider/releases/tag/v0.9.2). The anonymous download matched the packaged image byte for byte.
 
 - **Public release (0.9.1).** Published the source and installation guide in [beramm/TrackSlider](https://github.com/beramm/TrackSlider). Downloaded the Apple Silicon disk image anonymously from the README link and verified it matched the tested local copy byte for byte. The [release notes](https://github.com/beramm/TrackSlider/releases/tag/v0.9.1) include its SHA-256 checksum.
 
