@@ -48,6 +48,8 @@ Next, check the compact readout against the physical housing during a swipe on e
 
 ## Progress log
 
+- **Public release (0.9.1).** Published the source and installation guide in [beramm/TrackSlider](https://github.com/beramm/TrackSlider). Downloaded the Apple Silicon disk image anonymously from the README link and verified it matched the tested local copy byte for byte. The [release notes](https://github.com/beramm/TrackSlider/releases/tag/v0.9.1) include its SHA-256 checksum.
+
 - **Control menu (0.9.1).** Removed the edge labels, last-swipe readout, and their divider. Checked the visible menu before and after a simulated display swipe and exercised the haptic, pause, resume, and retry controls. Gesture and session tests passed. Verified the mounted [0.9.1 disk image](https://github.com/beramm/TrackSlider/releases/download/v0.9.1/TrackSlider-0.9.1-arm64.dmg) against the running app.
 
 - **Swipe to advance (0.9.0).** Replayed contacts through the app with simulated brightness devices and the actual guide window. Each matching swipe advanced once on lift, including at a brightness limit with haptics muted. Taps, wrong edges, cancelled swipes and failed device reads or writes kept the current lesson. Checked reopening during a swipe, Back, Next and final Done. Gesture, session, HUD and guide tests passed. Verified the mounted 0.9.0 disk image (`build/TrackSlider-0.9.0-arm64.dmg`) against the running build.
